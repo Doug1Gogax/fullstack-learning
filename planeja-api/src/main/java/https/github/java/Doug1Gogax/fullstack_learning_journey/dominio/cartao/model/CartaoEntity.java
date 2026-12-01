@@ -2,7 +2,6 @@ package https.github.java.Doug1Gogax.fullstack_learning_journey.dominio.cartao.m
 
 import java.time.LocalDateTime;
 import java.util.UUID;
-
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.PrePersist;
@@ -20,7 +19,7 @@ import lombok.Setter;
 @Table(name = "cartao")
 @Getter
 @Setter
-public abstract class CartaoEntity {
+public abstract class   CartaoEntity {
 
     private static final LocalDateTime LocalDataTime = null;
 

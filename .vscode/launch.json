@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PlanejaApiApplication<planeja-api>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "https.github.java.Doug1Gogax.fullstack_learning_journey.PlanejaApiApplication",
+            "projectName": "planeja-api",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
