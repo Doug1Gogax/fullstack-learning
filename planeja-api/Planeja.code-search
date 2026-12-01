@@ -1,0 +1,25 @@
+# Query: Planeja
+# ContextLines: 1
+
+6 resultados - 3 arquivos
+
+planeja-api/pom.xml:
+  11  	<groupId>https.github.com.Doug1Gogax.fullstack-learning-journey</groupId>
+  12: 	<artifactId>planeja-api</artifactId>
+  13  	<version>0.0.1-SNAPSHOT</version>
+
+planeja-api/src/main/java/https/github/java/Doug1Gogax/fullstack_learning_journey/PlanejaApiApplication.java:
+   6  @SpringBootApplication
+   7: public class PlanejaApiApplication {
+   8
+   9  	public static void main(String[] args) {
+  10: 		SpringApplication.run(PlanejaApiApplication.class, args);
+  11  	}
+
+planeja-api/src/main/resources/application.yml:
+  2    application:
+  3:     name: planeja-api
+  4  datasource:
+  5:   url: jdbc:h2:file:./data/planeja-db
+  6: #  url: jdbc:h2:mem:planeja-db
+  7    driver-class-name: org.h2.Driver
