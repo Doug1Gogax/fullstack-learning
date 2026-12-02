@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: https.github.com.Doug1Gogax.fullstack_learning_journey.PlanejaApiApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.965 s -- in https.github.com.Doug1Gogax.fullstack_learning_journey.PlanejaApiApplicationTests
