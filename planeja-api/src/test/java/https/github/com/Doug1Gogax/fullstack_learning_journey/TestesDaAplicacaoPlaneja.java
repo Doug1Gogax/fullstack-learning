@@ -15,17 +15,17 @@ import org.springframework.test.web.servlet.MvcResult;
 @SpringBootTest(
 		classes = https.github.java.Doug1Gogax.fullstack_learning_journey.PlanejaApiApplication.class,
 		webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
-class PlanejaApiApplicationTests {
+class TestesDaAplicacaoPlaneja {
 
 	@Autowired
 	private MockMvc mockMvc;
 
-	@Test
-	void contextLoads() {
+	@Test 
+	void contextoCarregado() {
 	}
 
 	@Test
-	void rootRouteReturnsApiStatus() throws Exception {
+	void rotaRaizRetornaStatusDaApi() throws Exception {
 		MvcResult result = mockMvc.perform(get("/"))
 				.andExpect(status().isOk())
 				.andReturn();

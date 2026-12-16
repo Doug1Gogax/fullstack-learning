@@ -19,7 +19,7 @@ import lombok.Setter;
 @Table(name = "cartao")
 @Getter
 @Setter
-public abstract class   CartaoEntity {
+public abstract class CartaoEntity{
 
     private static final LocalDateTime LocalDataTime = null;
 
