@@ -15,7 +15,7 @@ import org.springframework.test.web.servlet.MvcResult;
 @SpringBootTest(
 		classes = https.github.java.Doug1Gogax.fullstack_learning_journey.PlanejaApiApplication.class,
 		webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
-class TestesDaAplicacaoPlaneja {
+class PlanejaApiApplicationTests {
 
 	@Autowired
 	private MockMvc mockMvc;
